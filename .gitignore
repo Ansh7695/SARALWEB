@@ -1,0 +1,18 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Temporary & database test files
+*.db
+*.tmp
+*.log
+
+# Environments
+.env
+venv/
+ENV/
+
+# IDE / Editor files
+.vscode/
+.idea/

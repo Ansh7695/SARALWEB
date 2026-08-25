@@ -1,0 +1,6 @@
+# Dependencies for Persistent Priority Queue
+
+# Core implementation uses Python Standard Library (sqlite3, json, threading, dataclasses, time).
+# Optional: Install psycopg2-binary for PostgreSQL storage backend support.
+psycopg2-binary>=2.9.0; extra == 'postgresql'
+pytest>=7.0.0; extra == 'test'
